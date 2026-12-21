@@ -62,29 +62,12 @@ select_template() {
     echo -e "${CYAN}╔════════════════════════════════════════╗"
     echo -e "║      SELECT PHISHING TEMPLATE          ║"
     echo -e "╚════════════════════════════════════════╝${RESET}\n"
-    echo -e "  ${BOLD}[1]${RESET} 📹 Online Meeting      (Zoom/Teams clone)"
-    echo -e "  ${BOLD}[2]${RESET} 📺 Live YouTube TV     (Streaming page)"
-    echo -e "  ${BOLD}[3]${RESET} 🎉 Festival Wishes     (Greeting card)"
-    echo -e "  ${BOLD}[4]${RESET} 📱 QR Code Scanner     (Camera test page)"
-    echo -e "  ${BOLD}[5]${RESET} 🔒 Security Verify     (ID verification)"
-    echo -e "  ${BOLD}[6]${RESET} 💬 Video Chat          (Social video chat)\n"
-    read -rp "$(echo -e "${YELLOW}[?] Select template [1-6, default=1]: ${RESET}")" tmpl
+    echo -e "  ${BOLD}[1]${RESET} Jatai motors"
+    read -rp "$(echo -e "${YELLOW}[?] Select template [1-1, default=1]: ${RESET}")" tmpl
     case "$tmpl" in
-        2) SELECTED_TEMPLATE="youtube"   ;;
-        3) SELECTED_TEMPLATE="festival"  ;;
-        4) SELECTED_TEMPLATE="qrscanner" ;;
-        5) SELECTED_TEMPLATE="security"  ;;
-        6) SELECTED_TEMPLATE="videochat" ;;
-        *) SELECTED_TEMPLATE="meeting"   ;;
+        *) SELECTED_TEMPLATE="jatai_motors"   ;;
     esac
     echo -e "${GREEN}[✓] Template: ${BOLD}$SELECTED_TEMPLATE${RESET}\n"
-
-    # Ask for festival name if festival template selected
-    if [ "$SELECTED_TEMPLATE" = "festival" ]; then
-        read -rp "$(echo -e "${YELLOW}[?] Enter festival name (e.g. Diwali, Holi, Eid, Christmas): ${RESET}")" FESTIVAL_NAME
-        [ -z "$FESTIVAL_NAME" ] && FESTIVAL_NAME="Festival"
-        echo -e "${GREEN}[✓] Festival name set: ${BOLD}$FESTIVAL_NAME${RESET}\n"
-    fi
 }
 
 detect_platform() {

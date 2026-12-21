@@ -1,0 +1,1312 @@
+{
+  "site": {
+    "nome": "Jataí Motors",
+    "cidade": "Jataí",
+    "uf": "GO",
+    "taxa_juros_am": 1.59
+  },
+  "vendedores": [
+    {
+      "id": "v1",
+      "nome": "Jataí Motors Seminovos",
+      "tipo": "Loja",
+      "loja": true,
+      "cidade": "Jataí",
+      "uf": "GO",
+      "telefone": "(64) 3636-0101",
+      "whatsapp": "5564999990101"
+    },
+    {
+      "id": "v2",
+      "nome": "Jataí Motors Utilitários",
+      "tipo": "Loja",
+      "loja": true,
+      "cidade": "Rio Verde",
+      "uf": "GO",
+      "telefone": "(64) 3636-0202",
+      "whatsapp": "5564999990202"
+    },
+    {
+      "id": "v3",
+      "nome": "Jataí Motors Pesados",
+      "tipo": "Loja",
+      "loja": true,
+      "cidade": "Jataí",
+      "uf": "GO",
+      "telefone": "(64) 3636-0303",
+      "whatsapp": "5564999990303"
+    },
+    {
+      "id": "v5",
+      "nome": "Pedro José Silveira",
+      "tipo": "Particular",
+      "loja": false,
+      "cidade": "Jataí",
+      "uf": "GO",
+      "telefone": "(64) 99231-4087",
+      "whatsapp": "5564992314087"
+    },
+    {
+      "id": "v4",
+      "nome": "Jataí Motors Duas Rodas",
+      "tipo": "Loja",
+      "loja": true,
+      "cidade": "Jataí",
+      "uf": "GO",
+      "telefone": "(64) 3636-0404",
+      "whatsapp": "5564999990404"
+    }
+  ],
+  "veiculos": [
+    {
+      "id": "74810938",
+      "tipo": "maquinas",
+      "marca": "Caterpillar",
+      "modelo": "938H",
+      "versao": "Pá carregadeira 4x4 articulada",
+      "ano_fabricacao": 2008,
+      "ano_modelo": 2008,
+      "preco": 140000,
+      "uso": {
+        "valor": null,
+        "unidade": "h"
+      },
+      "cambio": "Automático",
+      "combustivel": "Diesel",
+      "cor": "Amarelo",
+      "portas": null,
+      "final_placa": null,
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "Procedência",
+        "Pronta para trabalhar"
+      ],
+      "itens": [
+        "Cabine fechada",
+        "Ar-condicionado",
+        "Caçamba com dentes",
+        "Pneus em bom estado",
+        "Escada de acesso",
+        "Retrovisores"
+      ],
+      "ficha_extra": {
+        "Tipo": "Pá carregadeira",
+        "Tração": "4x4",
+        "Direção": "Articulada",
+        "Cabine": "Fechada"
+      },
+      "descricao": "Vendo minha pá carregadeira Caterpillar 938H, ano 2008, de procedência. Só trabalhar!\n\nMáquina pronta para o serviço, com caçamba e dentes em uso normal de obra. Aceito visita para avaliação e teste no local.\nChame no WhatsApp ou ligue para agendar.",
+      "destaque": true,
+      "vendedor": "v5",
+      "publicado_ha_dias": 3,
+      "fotos": [
+        "img/maq2.jpg",
+        "img/maq1.jpg",
+        "img/maq3.jpg",
+        "img/maq4.jpg"
+      ]
+    },
+    {
+      "id": "83245267",
+      "tipo": "carros",
+      "marca": "Chevrolet",
+      "modelo": "Spin",
+      "versao": "1.8 LTZ 8V Flex 4p Automático",
+      "ano_fabricacao": 2023,
+      "ano_modelo": 2024,
+      "preco": 109900,
+      "uso": {
+        "valor": 38400,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Branco",
+      "portas": 4,
+      "final_placa": "3",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "IPVA 2026 pago",
+        "Único dono",
+        "Aceita troca"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Alarme",
+        "Airbag",
+        "Freios ABS",
+        "Central multimídia",
+        "Câmera de ré"
+      ],
+      "ficha_extra": {
+        "Lugares": "7",
+        "Carroceria": "Minivan"
+      },
+      "descricao": "Minivan 7 lugares revisada, com manual e chave reserva. Ideal para família. Laudo cautelar aprovado.",
+      "destaque": true,
+      "vendedor": "v1",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/83245267-1.jpg",
+        "img/83245267-2.jpg",
+        "img/83245267-3.jpg",
+        "img/83245267-4.jpg"
+      ]
+    },
+    {
+      "id": "81907455",
+      "tipo": "carros",
+      "marca": "Chevrolet",
+      "modelo": "Onix",
+      "versao": "RS 1.0 Turbo Flex Automático",
+      "ano_fabricacao": 2022,
+      "ano_modelo": 2023,
+      "preco": 94900,
+      "uso": {
+        "valor": 27100,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Cinza",
+      "portas": 4,
+      "final_placa": "7",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "IPVA 2026 pago",
+        "Garantia de fábrica"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Freios ABS",
+        "Central multimídia",
+        "Câmera de ré",
+        "Rodas de liga leve"
+      ],
+      "ficha_extra": {
+        "Carroceria": "Hatch"
+      },
+      "descricao": "Onix RS com baixa quilometragem, revisões em dia na concessionária.",
+      "destaque": true,
+      "vendedor": "v1",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/81907455-1.jpg",
+        "img/81907455-2.jpg",
+        "img/81907455-3.jpg",
+        "img/81907455-4.jpg"
+      ]
+    },
+    {
+      "id": "80561203",
+      "tipo": "carros",
+      "marca": "Volkswagen",
+      "modelo": "Gol",
+      "versao": "1.0 MPI Flex 4p",
+      "ano_fabricacao": 2021,
+      "ano_modelo": 2022,
+      "preco": 58900,
+      "uso": {
+        "valor": 46800,
+        "unidade": "km"
+      },
+      "cambio": "Manual",
+      "combustivel": "Flex",
+      "cor": "Prata",
+      "portas": 4,
+      "final_placa": "2",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "IPVA 2026 pago",
+        "Aceita troca"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Alarme"
+      ],
+      "ficha_extra": {
+        "Carroceria": "Hatch"
+      },
+      "descricao": "Econômico e de fácil manutenção. Pneus novos e documentação em dia.",
+      "destaque": false,
+      "vendedor": "v1",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/80561203-1.jpg",
+        "img/80561203-2.jpg",
+        "img/80561203-3.jpg",
+        "img/80561203-4.jpg"
+      ]
+    },
+    {
+      "id": "82118842",
+      "tipo": "carros",
+      "marca": "Fiat",
+      "modelo": "Strada",
+      "versao": "Freedom 1.3 CD Flex",
+      "ano_fabricacao": 2022,
+      "ano_modelo": 2022,
+      "preco": 92500,
+      "uso": {
+        "valor": 31500,
+        "unidade": "km"
+      },
+      "cambio": "Manual",
+      "combustivel": "Flex",
+      "cor": "Vermelho",
+      "portas": 4,
+      "final_placa": "5",
+      "cidade": "Rio Verde",
+      "uf": "GO",
+      "selos": [
+        "Aceita troca",
+        "Revisada"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Freios ABS",
+        "Central multimídia",
+        "Câmera de ré"
+      ],
+      "ficha_extra": {
+        "Carroceria": "Picape",
+        "Cabine": "Dupla"
+      },
+      "descricao": "Strada Freedom cabine dupla, perfeita para o trabalho e para o fim de semana.",
+      "destaque": false,
+      "vendedor": "v2",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/82118842-1.jpg",
+        "img/82118842-2.jpg",
+        "img/82118842-3.jpg",
+        "img/82118842-4.jpg"
+      ]
+    },
+    {
+      "id": "79330917",
+      "tipo": "carros",
+      "marca": "Toyota",
+      "modelo": "Hilux",
+      "versao": "CD SRX 2.8 TDI 4x4 Diesel Automático",
+      "ano_fabricacao": 2021,
+      "ano_modelo": 2021,
+      "preco": 259900,
+      "uso": {
+        "valor": 64200,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Diesel",
+      "cor": "Preto",
+      "portas": 4,
+      "final_placa": "9",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "IPVA 2026 pago",
+        "Único dono",
+        "Revisões na concessionária"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Freios ABS",
+        "Central multimídia",
+        "Câmera de ré",
+        "Sensor de estacionamento",
+        "Rodas de liga leve"
+      ],
+      "ficha_extra": {
+        "Tração": "4x4",
+        "Carroceria": "Picape"
+      },
+      "descricao": "Hilux SRX com todas as revisões feitas na autorizada. Pronta para a lida no campo ou na cidade.",
+      "destaque": true,
+      "vendedor": "v2",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/79330917-1.jpg",
+        "img/79330917-2.jpg",
+        "img/79330917-3.jpg",
+        "img/79330917-4.jpg"
+      ]
+    },
+    {
+      "id": "83010044",
+      "tipo": "carros",
+      "marca": "Toyota",
+      "modelo": "Corolla Cross",
+      "versao": "XRE 2.0 Flex Automático CVT",
+      "ano_fabricacao": 2023,
+      "ano_modelo": 2023,
+      "preco": 164900,
+      "uso": {
+        "valor": 18900,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Branco",
+      "portas": 4,
+      "final_placa": "4",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "Garantia de fábrica",
+        "IPVA 2026 pago",
+        "Único dono"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Freios ABS",
+        "Central multimídia",
+        "Câmera de ré",
+        "Sensor de estacionamento",
+        "Rodas de liga leve"
+      ],
+      "ficha_extra": {
+        "Carroceria": "SUV"
+      },
+      "descricao": "SUV completo, com garantia de fábrica ativa e revisões em dia.",
+      "destaque": true,
+      "vendedor": "v1",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/83010044-1.jpg",
+        "img/83010044-2.jpg",
+        "img/83010044-3.jpg",
+        "img/83010044-4.jpg"
+      ]
+    },
+    {
+      "id": "78655120",
+      "tipo": "carros",
+      "marca": "Jeep",
+      "modelo": "Compass",
+      "versao": "Longitude 1.3 T270 Turbo Flex Automático",
+      "ano_fabricacao": 2022,
+      "ano_modelo": 2022,
+      "preco": 139900,
+      "uso": {
+        "valor": 35700,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Cinza",
+      "portas": 4,
+      "final_placa": "6",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "IPVA 2026 pago",
+        "Aceita troca"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Freios ABS",
+        "Central multimídia",
+        "Câmera de ré",
+        "Sensor de estacionamento",
+        "Rodas de liga leve"
+      ],
+      "ficha_extra": {
+        "Carroceria": "SUV"
+      },
+      "descricao": "Compass Longitude com teto, central multimídia e pacote de segurança.",
+      "destaque": false,
+      "vendedor": "v1",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/78655120-1.jpg",
+        "img/78655120-2.jpg",
+        "img/78655120-3.jpg",
+        "img/78655120-4.jpg"
+      ]
+    },
+    {
+      "id": "82777301",
+      "tipo": "carros",
+      "marca": "Volkswagen",
+      "modelo": "T-Cross",
+      "versao": "200 TSI 1.0 Turbo Flex Automático",
+      "ano_fabricacao": 2021,
+      "ano_modelo": 2022,
+      "preco": 112900,
+      "uso": {
+        "valor": 41000,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Azul",
+      "portas": 4,
+      "final_placa": "1",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "IPVA 2026 pago",
+        "Revisada"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Freios ABS",
+        "Central multimídia",
+        "Câmera de ré",
+        "Sensor de estacionamento"
+      ],
+      "ficha_extra": {
+        "Carroceria": "SUV"
+      },
+      "descricao": "T-Cross econômico e confortável, perfeito para o dia a dia.",
+      "destaque": false,
+      "vendedor": "v1",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/82777301-1.jpg",
+        "img/82777301-2.jpg",
+        "img/82777301-3.jpg",
+        "img/82777301-4.jpg"
+      ]
+    },
+    {
+      "id": "77420188",
+      "tipo": "carros",
+      "marca": "Honda",
+      "modelo": "Civic",
+      "versao": "EXL 2.0 Flex Automático CVT",
+      "ano_fabricacao": 2019,
+      "ano_modelo": 2019,
+      "preco": 109900,
+      "uso": {
+        "valor": 58300,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Preto",
+      "portas": 4,
+      "final_placa": "8",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "Único dono",
+        "Aceita troca"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Freios ABS",
+        "Central multimídia",
+        "Câmera de ré",
+        "Sensor de estacionamento",
+        "Rodas de liga leve",
+        "Retrovisores elétricos"
+      ],
+      "ficha_extra": {
+        "Carroceria": "Sedã"
+      },
+      "descricao": "Civic EXL com bancos de couro e revisões em dia. Carro de garagem.",
+      "destaque": false,
+      "vendedor": "v1",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/77420188-1.jpg",
+        "img/77420188-2.jpg",
+        "img/77420188-3.jpg",
+        "img/77420188-4.jpg"
+      ]
+    },
+    {
+      "id": "81234690",
+      "tipo": "carros",
+      "marca": "Hyundai",
+      "modelo": "HB20",
+      "versao": "1.6 Comfort Plus Flex Automático",
+      "ano_fabricacao": 2021,
+      "ano_modelo": 2021,
+      "preco": 62900,
+      "uso": {
+        "valor": 52000,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Prata",
+      "portas": 4,
+      "final_placa": "3",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "IPVA 2026 pago"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Central multimídia",
+        "Câmera de ré"
+      ],
+      "ficha_extra": {
+        "Carroceria": "Hatch"
+      },
+      "descricao": "HB20 automático, ótimo custo-benefício.",
+      "destaque": false,
+      "vendedor": "v1",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/81234690-1.jpg",
+        "img/81234690-2.jpg",
+        "img/81234690-3.jpg",
+        "img/81234690-4.jpg"
+      ]
+    },
+    {
+      "id": "80098815",
+      "tipo": "carros",
+      "marca": "Renault",
+      "modelo": "Duster",
+      "versao": "1.6 Dynamique Flex",
+      "ano_fabricacao": 2020,
+      "ano_modelo": 2021,
+      "preco": 69900,
+      "uso": {
+        "valor": 60100,
+        "unidade": "km"
+      },
+      "cambio": "Manual",
+      "combustivel": "Flex",
+      "cor": "Laranja",
+      "portas": 4,
+      "final_placa": "0",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "Aceita troca"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Central multimídia",
+        "Câmera de ré"
+      ],
+      "ficha_extra": {
+        "Carroceria": "SUV"
+      },
+      "descricao": "Duster robusto, pronto para estrada de terra e asfalto.",
+      "destaque": false,
+      "vendedor": "v1",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/80098815-1.jpg",
+        "img/80098815-2.jpg",
+        "img/80098815-3.jpg",
+        "img/80098815-4.jpg"
+      ]
+    },
+    {
+      "id": "79987312",
+      "tipo": "carros",
+      "marca": "Fiat",
+      "modelo": "Toro",
+      "versao": "Freedom 1.3 T270 Flex Automático",
+      "ano_fabricacao": 2020,
+      "ano_modelo": 2021,
+      "preco": 114900,
+      "uso": {
+        "valor": 57000,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Branco",
+      "portas": 4,
+      "final_placa": "2",
+      "cidade": "Rio Verde",
+      "uf": "GO",
+      "selos": [
+        "IPVA 2026 pago",
+        "Aceita troca"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Freios ABS",
+        "Central multimídia",
+        "Câmera de ré"
+      ],
+      "ficha_extra": {
+        "Carroceria": "Picape"
+      },
+      "descricao": "Toro Freedom automática, cabine dupla e caçamba com protetor.",
+      "destaque": false,
+      "vendedor": "v2",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/79987312-1.jpg",
+        "img/79987312-2.jpg",
+        "img/79987312-3.jpg",
+        "img/79987312-4.jpg"
+      ]
+    },
+    {
+      "id": "82640019",
+      "tipo": "carros",
+      "marca": "Hyundai",
+      "modelo": "Creta",
+      "versao": "Limited 1.0 Turbo Flex Automático",
+      "ano_fabricacao": 2022,
+      "ano_modelo": 2023,
+      "preco": 119900,
+      "uso": {
+        "valor": 29800,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Branco",
+      "portas": 4,
+      "final_placa": "5",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "IPVA 2026 pago",
+        "Aceita troca"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Freios ABS",
+        "Central multimídia",
+        "Câmera de ré",
+        "Sensor de estacionamento"
+      ],
+      "ficha_extra": {
+        "Carroceria": "SUV"
+      },
+      "descricao": "Creta Limited completo, com teto solar e pacote de segurança.",
+      "destaque": false,
+      "vendedor": "v1",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/82640019-1.jpg",
+        "img/82640019-2.jpg",
+        "img/82640019-3.jpg",
+        "img/82640019-4.jpg"
+      ]
+    },
+    {
+      "id": "80874423",
+      "tipo": "carros",
+      "marca": "Nissan",
+      "modelo": "Kicks",
+      "versao": "SV 1.6 CVT Flex",
+      "ano_fabricacao": 2021,
+      "ano_modelo": 2022,
+      "preco": 98900,
+      "uso": {
+        "valor": 39500,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Cinza",
+      "portas": 4,
+      "final_placa": "7",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "IPVA 2026 pago",
+        "Revisada"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Central multimídia",
+        "Câmera de ré",
+        "Sensor de estacionamento"
+      ],
+      "ficha_extra": {
+        "Carroceria": "SUV"
+      },
+      "descricao": "Kicks SV automático, econômico e confortável.",
+      "destaque": false,
+      "vendedor": "v1",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/80874423-1.jpg",
+        "img/80874423-2.jpg",
+        "img/80874423-3.jpg",
+        "img/80874423-4.jpg"
+      ]
+    },
+    {
+      "id": "81502266",
+      "tipo": "carros",
+      "marca": "Honda",
+      "modelo": "HR-V",
+      "versao": "EXL 1.5 Turbo Flex CVT",
+      "ano_fabricacao": 2022,
+      "ano_modelo": 2022,
+      "preco": 149900,
+      "uso": {
+        "valor": 26400,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Prata",
+      "portas": 4,
+      "final_placa": "9",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "Único dono",
+        "Garantia de fábrica"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Freios ABS",
+        "Central multimídia",
+        "Câmera de ré",
+        "Sensor de estacionamento",
+        "Rodas de liga leve",
+        "Retrovisores elétricos"
+      ],
+      "ficha_extra": {
+        "Carroceria": "SUV"
+      },
+      "descricao": "HR-V EXL com bancos em couro, baixa quilometragem.",
+      "destaque": true,
+      "vendedor": "v1",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/81502266-1.jpg",
+        "img/81502266-2.jpg",
+        "img/81502266-3.jpg",
+        "img/81502266-4.jpg"
+      ]
+    },
+    {
+      "id": "79105378",
+      "tipo": "carros",
+      "marca": "Volkswagen",
+      "modelo": "Amarok",
+      "versao": "V6 Highline 3.0 TDI 4x4 Diesel Automática",
+      "ano_fabricacao": 2018,
+      "ano_modelo": 2018,
+      "preco": 224900,
+      "uso": {
+        "valor": 89000,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Diesel",
+      "cor": "Preto",
+      "portas": 4,
+      "final_placa": "2",
+      "cidade": "Rio Verde",
+      "uf": "GO",
+      "selos": [
+        "Revisada",
+        "Aceita troca"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Freios ABS",
+        "Central multimídia",
+        "Câmera de ré",
+        "Sensor de estacionamento"
+      ],
+      "ficha_extra": {
+        "Tração": "4x4",
+        "Carroceria": "Picape"
+      },
+      "descricao": "Amarok V6 Highline, potência de sobra para o trabalho e o lazer.",
+      "destaque": false,
+      "vendedor": "v2",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/79105378-1.jpg",
+        "img/79105378-2.jpg",
+        "img/79105378-3.jpg",
+        "img/79105378-4.jpg"
+      ]
+    },
+    {
+      "id": "78890631",
+      "tipo": "carros",
+      "marca": "Mitsubishi",
+      "modelo": "L200 Triton",
+      "versao": "Sport HPE-S 2.4 4x4 Diesel Automática",
+      "ano_fabricacao": 2022,
+      "ano_modelo": 2022,
+      "preco": 239900,
+      "uso": {
+        "valor": 47500,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Diesel",
+      "cor": "Branco",
+      "portas": 4,
+      "final_placa": "6",
+      "cidade": "Rio Verde",
+      "uf": "GO",
+      "selos": [
+        "IPVA 2026 pago",
+        "Único dono"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Vidros elétricos",
+        "Travas elétricas",
+        "Airbag",
+        "Freios ABS",
+        "Central multimídia",
+        "Câmera de ré",
+        "Sensor de estacionamento"
+      ],
+      "ficha_extra": {
+        "Tração": "4x4",
+        "Carroceria": "Picape"
+      },
+      "descricao": "L200 Triton Sport HPE-S, cabine dupla, completa.",
+      "destaque": true,
+      "vendedor": "v2",
+      "publicado_ha_dias": 11,
+      "fotos": [
+        "img/78890631-1.jpg",
+        "img/78890631-2.jpg",
+        "img/78890631-3.jpg",
+        "img/78890631-4.jpg"
+      ]
+    },
+    {
+      "id": "76340091",
+      "tipo": "motos",
+      "marca": "BMW",
+      "modelo": "R 1250 GS",
+      "versao": "Premium 1254cc",
+      "ano_fabricacao": 2021,
+      "ano_modelo": 2021,
+      "preco": 84900,
+      "uso": {
+        "valor": 18700,
+        "unidade": "km"
+      },
+      "cambio": "Manual",
+      "combustivel": "Gasolina",
+      "cor": "Branco",
+      "portas": null,
+      "final_placa": "4",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "IPVA 2026 pago",
+        "Único dono"
+      ],
+      "itens": [
+        "ABS",
+        "Controle de tração",
+        "Modos de pilotagem",
+        "Malas laterais",
+        "Piloto automático",
+        "Punhos aquecidos"
+      ],
+      "ficha_extra": {
+        "Cilindrada": "1254 cc",
+        "Tipo": "Trail"
+      },
+      "descricao": "R 1250 GS impecável, revisões na BMW. Acompanha malas laterais.",
+      "destaque": true,
+      "vendedor": "v4",
+      "publicado_ha_dias": 13,
+      "fotos": [
+        "img/76340091-1.jpg",
+        "img/76340091-2.jpg",
+        "img/76340091-3.jpg"
+      ]
+    },
+    {
+      "id": "77018834",
+      "tipo": "caminhoes",
+      "marca": "Scania",
+      "modelo": "R 450",
+      "versao": "Highline 6x2 Diesel",
+      "ano_fabricacao": 2019,
+      "ano_modelo": 2019,
+      "preco": 489000,
+      "uso": {
+        "valor": 412000,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Diesel",
+      "cor": "Branco",
+      "portas": null,
+      "final_placa": "3",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "Revisado",
+        "Aceita troca"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção hidráulica",
+        "Retarder",
+        "Piloto automático",
+        "Cabine leito",
+        "Rastreador"
+      ],
+      "ficha_extra": {
+        "Tração": "6x2",
+        "Potência": "450 cv",
+        "Cabine": "Leito"
+      },
+      "descricao": "Cavalo mecânico Scania R 450 Highline, ótimo estado, pronto para rodar.",
+      "destaque": true,
+      "vendedor": "v3",
+      "publicado_ha_dias": 13,
+      "fotos": [
+        "img/77018834-1.jpg",
+        "img/77018834-2.jpg",
+        "img/77018834-3.jpg",
+        "img/77018834-4.jpg"
+      ]
+    },
+    {
+      "id": "76777205",
+      "tipo": "caminhoes",
+      "marca": "Volvo",
+      "modelo": "FH",
+      "versao": "FH 540 6x4 Globetrotter",
+      "ano_fabricacao": 2018,
+      "ano_modelo": 2019,
+      "preco": 529000,
+      "uso": {
+        "valor": 528000,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Diesel",
+      "cor": "Branco",
+      "portas": null,
+      "final_placa": "1",
+      "cidade": "Rio Verde",
+      "uf": "GO",
+      "selos": [
+        "Revisado"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção hidráulica",
+        "Freio motor",
+        "Piloto automático",
+        "Cabine leito",
+        "Rastreador"
+      ],
+      "ficha_extra": {
+        "Tração": "6x4",
+        "Potência": "540 cv",
+        "Cabine": "Leito"
+      },
+      "descricao": "Volvo FH 540 com revisões em dia. Documentação ok.",
+      "destaque": false,
+      "vendedor": "v3",
+      "publicado_ha_dias": 13,
+      "fotos": [
+        "img/76777205-1.jpg",
+        "img/76777205-2.jpg",
+        "img/76777205-3.jpg",
+        "img/76777205-4.jpg"
+      ]
+    },
+    {
+      "id": "75592418",
+      "tipo": "caminhoes",
+      "marca": "Mercedes-Benz",
+      "modelo": "Actros",
+      "versao": "2651 6x4 Diesel",
+      "ano_fabricacao": 2020,
+      "ano_modelo": 2020,
+      "preco": 455000,
+      "uso": {
+        "valor": 298000,
+        "unidade": "km"
+      },
+      "cambio": "Automático",
+      "combustivel": "Diesel",
+      "cor": "Branco",
+      "portas": null,
+      "final_placa": "8",
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "Aceita troca",
+        "IPVA 2026 pago"
+      ],
+      "itens": [
+        "Ar-condicionado",
+        "Direção hidráulica",
+        "Retarder",
+        "Piloto automático",
+        "Cabine leito"
+      ],
+      "ficha_extra": {
+        "Tração": "6x4",
+        "Potência": "510 cv",
+        "Cabine": "Leito"
+      },
+      "descricao": "Actros 2651 em excelente estado, pneus novos.",
+      "destaque": false,
+      "vendedor": "v3",
+      "publicado_ha_dias": 13,
+      "fotos": [
+        "img/75592418-1.jpg",
+        "img/75592418-2.jpg",
+        "img/75592418-3.jpg",
+        "img/75592418-4.jpg"
+      ]
+    },
+    {
+      "id": "74295560",
+      "tipo": "maquinas",
+      "marca": "Caterpillar",
+      "modelo": "330",
+      "versao": "Escavadeira hidráulica sobre esteiras",
+      "ano_fabricacao": 2012,
+      "ano_modelo": 2012,
+      "preco": 385000,
+      "uso": {
+        "valor": 9800,
+        "unidade": "h"
+      },
+      "cambio": "Hidráulico",
+      "combustivel": "Diesel",
+      "cor": "Amarelo",
+      "portas": null,
+      "final_placa": null,
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "Procedência",
+        "Revisada"
+      ],
+      "itens": [
+        "Cabine fechada",
+        "Ar-condicionado",
+        "Esteiras em bom estado",
+        "Martelo hidráulico (opcional)"
+      ],
+      "ficha_extra": {
+        "Tipo": "Escavadeira",
+        "Peso operacional": "≈ 30 t"
+      },
+      "descricao": "Escavadeira Caterpillar 330 pronta para obra. Manutenção em dia.",
+      "destaque": true,
+      "vendedor": "v3",
+      "publicado_ha_dias": 13,
+      "fotos": [
+        "img/74295560-1.jpg",
+        "img/74295560-2.jpg"
+      ]
+    },
+    {
+      "id": "73810927",
+      "tipo": "maquinas",
+      "marca": "John Deere",
+      "modelo": "6155M",
+      "versao": "Trator agrícola 4x4",
+      "ano_fabricacao": 2017,
+      "ano_modelo": 2017,
+      "preco": 319000,
+      "uso": {
+        "valor": 4300,
+        "unidade": "h"
+      },
+      "cambio": "Mecânico",
+      "combustivel": "Diesel",
+      "cor": "Verde",
+      "portas": null,
+      "final_placa": null,
+      "cidade": "Rio Verde",
+      "uf": "GO",
+      "selos": [
+        "Revisado",
+        "Aceita troca"
+      ],
+      "itens": [
+        "Cabine climatizada",
+        "Tração 4x4",
+        "Tomada de força",
+        "Engate hidráulico",
+        "Lastros dianteiros"
+      ],
+      "ficha_extra": {
+        "Tipo": "Trator",
+        "Tração": "4x4",
+        "Potência": "≈ 155 cv"
+      },
+      "descricao": "Trator John Deere 6155M, ótimo para plantio e transporte.",
+      "destaque": false,
+      "vendedor": "v3",
+      "publicado_ha_dias": 13,
+      "fotos": [
+        "img/73810927-1.jpg",
+        "img/73810927-2.jpg",
+        "img/73810927-3.jpg",
+        "img/73810927-4.jpg"
+      ]
+    },
+    {
+      "id": "73305581",
+      "tipo": "maquinas",
+      "marca": "New Holland",
+      "modelo": "T7.230",
+      "versao": "Trator agrícola 4x4 Auto Command",
+      "ano_fabricacao": 2016,
+      "ano_modelo": 2016,
+      "preco": 298000,
+      "uso": {
+        "valor": 5200,
+        "unidade": "h"
+      },
+      "cambio": "Automático",
+      "combustivel": "Diesel",
+      "cor": "Azul",
+      "portas": null,
+      "final_placa": null,
+      "cidade": "Rio Verde",
+      "uf": "GO",
+      "selos": [
+        "Procedência"
+      ],
+      "itens": [
+        "Cabine climatizada",
+        "Tração 4x4",
+        "Tomada de força",
+        "Engate hidráulico"
+      ],
+      "ficha_extra": {
+        "Tipo": "Trator",
+        "Tração": "4x4",
+        "Potência": "≈ 230 cv"
+      },
+      "descricao": "New Holland T7.230 com baixa hora de uso, sempre na garagem.",
+      "destaque": false,
+      "vendedor": "v3",
+      "publicado_ha_dias": 13,
+      "fotos": [
+        "img/73305581-1.jpg",
+        "img/73305581-2.jpg",
+        "img/73305581-3.jpg",
+        "img/73305581-4.jpg"
+      ]
+    },
+    {
+      "id": "72118349",
+      "tipo": "maquinas",
+      "marca": "Komatsu",
+      "modelo": "D65EX",
+      "versao": "Trator de esteiras",
+      "ano_fabricacao": 2014,
+      "ano_modelo": 2014,
+      "preco": 520000,
+      "uso": {
+        "valor": 7600,
+        "unidade": "h"
+      },
+      "cambio": "Hidráulico",
+      "combustivel": "Diesel",
+      "cor": "Amarelo",
+      "portas": null,
+      "final_placa": null,
+      "cidade": "Jataí",
+      "uf": "GO",
+      "selos": [
+        "Procedência",
+        "Revisada"
+      ],
+      "itens": [
+        "Cabine com ROPS",
+        "Lâmina angulável",
+        "Ripper traseiro",
+        "Esteiras novas"
+      ],
+      "ficha_extra": {
+        "Tipo": "Trator de esteiras",
+        "Peso operacional": "≈ 20 t"
+      },
+      "descricao": "Trator de esteiras Komatsu D65EX para terraplenagem pesada.",
+      "destaque": false,
+      "vendedor": "v3",
+      "publicado_ha_dias": 13,
+      "fotos": [
+        "img/72118349-1.jpg",
+        "img/72118349-2.jpg"
+      ]
+    }
+  ]
+}

